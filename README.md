@@ -1,4 +1,14 @@
 ## Hi there 👋
+I am Avni a first year student of botany department from Miranda House UNiversity of Delhi. I am pasionate about content writing, creating social media content and art.
+
+## Tech and Skills
+I am currently learning python
+Skills - Content writing, content editing, graphic design, 
+
+### What I'm up to
+As being a botany student I want to explore the world as well as myself
+Learning new skills
+Blending my love for biology and art with software solutions
 
 <!--
 **Avni-257/Avni-257** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
