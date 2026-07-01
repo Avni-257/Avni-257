@@ -1,5 +1,5 @@
 ## Hi there 👋
-I am Avni a first year student of botany department from Miranda House UNiversity of Delhi. I am pasionate about content writing, creating social media content and art.
+I am Avni a first year student of botany department from Miranda House University of Delhi. I am passionate about content writing, creating social media content and art.
 
 ## Tech and Skills
 I am currently learning python
